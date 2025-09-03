@@ -1,0 +1,16 @@
+div {
+  background-color: blue;
+  margin: 5px;
+  display: inline;
+}
+
+span {
+  background-color: yellow;
+  margin: 5px;
+  display: block;
+}
+img {
+  width: 200px;
+  float: left;
+  margin: 0px 15px 10px 0px;
+}

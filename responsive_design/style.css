@@ -1,0 +1,17 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+
+.responsive-box {
+  width: 100%;
+  padding: 50px;
+  background: skyblue;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .responsive-box {
+    background: lightgreen;
+    font-size: 16px;
+  }
+}

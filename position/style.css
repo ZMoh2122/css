@@ -1,0 +1,9 @@
+div {
+  position: relative;
+  border-style: solid;
+  border-color: aqua;
+  border-width: 10px;
+  height: 200px;
+  width: 200px;
+  border-radius: 20px;
+}

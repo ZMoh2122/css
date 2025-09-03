@@ -1,0 +1,26 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+
+.animate-btn {
+  padding: 15px 25px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.animate-btn:hover {
+  transform: scale(1.2);
+  background: darkred;
+}
+
+/* Keyframe animation */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.animate-btn {
+  animation: pulse 2s infinite;
+}

@@ -1,0 +1,16 @@
+h1 {
+  color: blue;
+  text-align: center;
+  text-decoration: underline;
+  text-transform: uppercase;
+  text-shadow: 8px 8px 5px red;
+
+  font-size: 55px;
+}
+p {
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  text-indent: 50px;
+  line-height: 40px;
+  white-space: normal;
+}

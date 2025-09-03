@@ -1,0 +1,11 @@
+.thefirst {
+  color: blue;
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+
+p {
+  font-family: "Caveat", cursive;
+}

@@ -1,0 +1,17 @@
+div {
+  border-style: ridge;
+  border-color: blueviolet;
+  border-width: 8px;
+  height: 200px;
+  width: 200px;
+  background-color: blue;
+  background-image: url(https://miro.medium.com/v2/resize:fit:1400/1*xMuIOwjliGUPjkzukeWKfw.jpeg);
+  background-size: cover;
+  border-radius: 20px;
+
+  outline-style: ridge;
+  outline-color: green;
+  outline-width: 8px;
+  outline-offset: 3px;
+  margin-left: 50px;
+}

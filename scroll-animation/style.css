@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+
+.spacer { height: 100vh; } /* space to scroll */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1s, transform 1s;
+}
+
+.fade-in:target, .fade-in:focus-within, .fade-in:hover {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,15 @@
+h1 {
+  color: blueviolet !important;
+  text-align: center;
+  font-size: 45 px;
+}
+
+p {
+  color: brown;
+  background-color: aquamarine;
+}
+
+#thegreener {
+  color: green;
+  text-decoration: underline;
+}

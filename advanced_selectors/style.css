@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  line-height: 1.6;
+  background: #f3f4f6;
+  color: #111;
+}
+
+/* --- Pseudo-classes --- */
+.pseudo-demo li:first-child {
+  color: red;
+}
+.pseudo-demo li:last-child {
+  color: green;
+}
+.pseudo-demo li:nth-child(2) {
+  font-weight: bold;
+}
+.pseudo-demo li:hover {
+  background: yellow;
+}
+
+/* --- Pseudo-elements --- */
+.pseudo-element::before {
+  content: "👉 ";
+  color: blue;
+}
+.pseudo-element::after {
+  content: " 👈";
+  color: red;
+}
+
+/* --- Complex selectors --- */
+.complex-demo p.highlight {
+  background: lightblue;
+}
+.complex-demo p:not(.highlight) {
+  color: gray;
+}
+.complex-demo :is(p.highlight) {
+  border-left: 4px solid blue;
+  padding-left: 5px;
+}
